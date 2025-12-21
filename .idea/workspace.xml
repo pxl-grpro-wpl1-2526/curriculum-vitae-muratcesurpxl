@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="41538070-b588-4570-82a3-a92bbed5b2ba" name="Changes" comment="web 01">
+      <change afterPath="$PROJECT_DIR$/.idea/curriculum-vitae-muratcesurpxl.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/afbeeldingen/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/afbeeldingen/img_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/afbeeldingen/img_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/afbeeldingen/img_5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/afbeeldingen/murat.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/bla bla.html" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;muratcesurpxl&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/pxl-grpro-wpl1-2526/curriculum-vitae-muratcesurpxl.git&quot;,
+    &quot;accountId&quot;: &quot;e150d366-5242-4b87-838a-e45428a8c479&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="37AAjpuRvMC7fLil9MCQORB5FOF" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\12400697\curriculum-vitae-muratcesurpxl\css" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-7c0b70fcd90d-JavaScript-WS-242.21829.149" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="41538070-b588-4570-82a3-a92bbed5b2ba" name="Changes" comment="" />
+      <created>1766335639651</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1766335639651</updated>
+      <workItem from="1766335640717" duration="525000" />
+      <workItem from="1766336472977" duration="92000" />
+      <workItem from="1766339512488" duration="42000" />
+      <workItem from="1766339652876" duration="14000" />
+      <workItem from="1766339692172" duration="132000" />
+      <workItem from="1766339853239" duration="25000" />
+      <workItem from="1766339933839" duration="82000" />
+      <workItem from="1766340060905" duration="40000" />
+      <workItem from="1766340119649" duration="47000" />
+      <workItem from="1766340187198" duration="26000" />
+      <workItem from="1766340253249" duration="95000" />
+      <workItem from="1766340369553" duration="12000" />
+      <workItem from="1766340393240" duration="17000" />
+      <workItem from="1766340436220" duration="9000" />
+      <workItem from="1766340463028" duration="8000" />
+      <workItem from="1766340525166" duration="37000" />
+      <workItem from="1766340578893" duration="61000" />
+      <workItem from="1766340660062" duration="27000" />
+      <workItem from="1766340697849" duration="21000" />
+      <workItem from="1766340765105" duration="20000" />
+      <workItem from="1766340802597" duration="75000" />
+      <workItem from="1766340887570" duration="193000" />
+      <workItem from="1766341132716" duration="191000" />
+      <workItem from="1766341347456" duration="59000" />
+      <workItem from="1766341420901" duration="14000" />
+      <workItem from="1766341453011" duration="43000" />
+      <workItem from="1766341508994" duration="21000" />
+      <workItem from="1766341562035" duration="22000" />
+      <workItem from="1766341606844" duration="36000" />
+      <workItem from="1766341730137" duration="695000" />
+    </task>
+    <task id="LOCAL-00001" summary="web 01">
+      <option name="closed" value="true" />
+      <created>1766335863630</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1766335863630</updated>
+    </task>
+    <task id="LOCAL-00002" summary="web 01">
+      <option name="closed" value="true" />
+      <created>1766335903105</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1766335903105</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="web 01" />
+    <option name="LAST_COMMIT_MESSAGE" value="web 01" />
+  </component>
+</project>
