@@ -170,7 +170,7 @@ html{
     transition: 0.3s;
 }
 
-/*WEB-08
+/*WEB-08*/
 
 a{
     transition: 1s ease;
@@ -183,7 +183,7 @@ a{
     color: #ffffff;
     position: sticky;
     top: 0;
-    z-index: 1000; /* balk zweeft over alles
+    z-index: 1000; /* balk zweeft over alles*/
     margin: 20px auto;
     border-radius: 15px;
 
