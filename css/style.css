@@ -261,7 +261,7 @@ a{
     color: var(--dark-emerald);
 }
 
-/*WEB-12
+/*WEB-12*/
 
 @media (max-width: 575px) {
     .language-table { display: none; }
